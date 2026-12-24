@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0d1a1e">
+<title>Rising</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/theme.js"></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="w"><button class="brand" data-pg="today">Rising</button><div class="swap" role="group" aria-label="Machine"><button data-do="machine" data-v="halo" aria-label="Inference Provider, Strix Halo">Halo</button><button data-do="machine" data-v="cuda" aria-label="Laptop, RTX 4090">4090</button></div><div class="hr"><button class="day" id="day" aria-expanded="false" aria-controls="hist"></button><button class="gear" data-pg="settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button></div></header>
+<div class="w" id="hist" hidden></div>
+<nav aria-label="Main"></nav>
+<main class="w" id="m" tabindex="-1"><p class="mut">Loading…</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

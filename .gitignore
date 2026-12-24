@@ -1,0 +1,17 @@
+# Secrets and settings
+secrets/
+*.env
+.env*
+!*.env.example
+*.key
+*.pem
+# Databases and collected data
+data/
+backups/
+*.db
+*.db-*
+*.sqlite*
+# Python
+__pycache__/
+*.pyc
+.venv/

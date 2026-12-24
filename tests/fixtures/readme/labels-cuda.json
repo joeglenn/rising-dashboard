@@ -1,0 +1,18 @@
+{
+ "example/amd-only": "no",
+ "example/cuda-only": "ok",
+ "example/newer-card-only": "unclear",
+ "example/too-much-memory": "no",
+ "example/negated": "unclear",
+ "example/dated-news": "unclear",
+ "example/says-nothing": "unclear",
+ "example/docker-service": "ok",
+ "example/every-platform": "ok",
+ "example/windows-app": "ok",
+ "example/apple-only": "unclear",
+ "example/unnamed-graphics-card": "unclear",
+ "example/maker-named-not-required": "unclear",
+ "example/cpu-with-cuda-extras": "ok",
+ "example/bigger-card-recommended": "unclear",
+ "example/amd-for-one-part": "ok"
+}
